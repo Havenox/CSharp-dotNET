@@ -1,5 +1,7 @@
 # 🔹 ETAPA 7 — Segurança e Performance
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3b0c-77e4-800e-90de-5e1fc871749f)
+
 > **Objetivo:** Aprimorar a robustez da aplicação, aumentando sua segurança e eficiência com recursos nativos do .NET 8 e boas práticas de backend profissional.
 
 ---

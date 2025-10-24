@@ -1,5 +1,7 @@
 # ETAPA 5 — Autenticação e Autorização (JWT)
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3ae4-360c-800e-acb2-9befca9740a0)
+
 > **Objetivo:** Proteger rotas, implementar login real, validar tokens e controlar o acesso de usuários com papéis (roles). No final, você terá uma **API de Usuários** com **JWT + Roles + Refresh Token** usando **.NET 8**.
 
 ---

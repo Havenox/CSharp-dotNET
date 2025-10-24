@@ -1,5 +1,7 @@
 # ETAPA 3 — DTOs e Boas Práticas de Arquitetura (Aulas completas)
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3a80-dca0-800e-b9bc-b84139702765)
+
 > **Objetivo da etapa**: organizar o código de forma escalável e profissional, separando responsabilidades (camadas), implementando **DTOs**, **Services**, **Repositories** e **Injeção de Dependência**. No final, você terá um **CRUD de Usuários** em memória, com mapeamento entre Entidades e DTOs usando **AutoMapper**.
 
 ---

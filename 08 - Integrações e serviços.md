@@ -1,5 +1,7 @@
 # 🧩 ETAPA 8 — Integrações e Serviços
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3b17-be54-800e-af3e-223830158415)
+
 ## 🎯 Objetivo
 
 Aprender a consumir APIs externas, fazer upload/download de arquivos, enviar e-mails automatizados e executar tarefas em segundo plano. Essas são habilidades essenciais para qualquer backend real que interage com sistemas externos e executa rotinas automáticas.

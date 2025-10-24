@@ -1,5 +1,7 @@
 # 🔹 ETAPA 6 — Recursos avançados da API (Aulas completas)
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3af3-cba4-800e-8e80-bf57a17526de)
+
 > **Objetivo da etapa**: preparar o backend para uso real com paginação, filtros e ordenação, CORS, tratamento global de exceções, logs estruturados e documentação com Swagger. Ao fim, você entrega uma **API de Catálogo de Filmes** pronta para rodar em produção.
 
 ---

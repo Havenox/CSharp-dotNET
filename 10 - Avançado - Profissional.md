@@ -1,5 +1,7 @@
 # ETAPA 10 — Avançado / Profissional
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3b31-4e80-800e-8b5a-6d0014b98e6f)
+
 > **Objetivo da etapa:** dominar padrões e tecnologias de alto nível (CQRS + MediatR, Event‑Driven com RabbitMQ/Kafka, SignalR, gRPC/GraphQL e Multi‑Tenant), concluindo com um **projeto SaaS RESTful completo** pronto para produção.
 
 ---

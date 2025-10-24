@@ -1,5 +1,7 @@
 # ETAPA 4 — Banco de Dados + Entity Framework Core (Aulas completas)
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3a8f-5054-800e-aa00-6405250ee9e9)
+
 > **Objetivo da etapa:** conectar seu projeto a um banco real, modelar entidades, aplicar migrations, consultar com LINQ e organizar o acesso a dados com um repositório genérico. No final, você terá uma API de Produtos persistente e pronta para evoluir.
 
 ---

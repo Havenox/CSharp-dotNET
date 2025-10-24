@@ -1,5 +1,7 @@
 # ETAPA 2 — Fundamentos de ASP.NET Core Web API
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3a6e-c124-800e-94e6-2a806e4cd8f3)
+
 > **Formato:** Aula completa, passo a passo, em Markdown.
 > **Objetivo geral:** Entender o que é uma API, dominar a estrutura base do ASP.NET Core, controllers, rotas e respostas HTTP, e criar uma API simples funcional (To‑Do API) para praticar.
 

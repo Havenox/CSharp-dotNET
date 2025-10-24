@@ -1,5 +1,7 @@
 # ETAPA 1 — Fundamentos essenciais de C# e .NET (Aulas completas)
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3a35-0528-800e-ac85-be702512b656)
+
 > **Avô (sumário da etapa):** Dominar a linguagem C#, entender a base da plataforma .NET e consolidar conceitos essenciais de programação antes de criar APIs.
 >
 > **Pai (plano da etapa):** 5 passos teóricos‑práticos + 1 mini‑projeto integrador.

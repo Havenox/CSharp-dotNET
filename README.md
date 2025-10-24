@@ -16,6 +16,8 @@
 
 > Sistema de controle de estoque em console (CRUD de produtos, salvar em JSON local).
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3a35-0528-800e-ac85-be702512b656)
+
 ---
 
 ## 🔹 [ETAPA 2 — Fundamentos de ASP.NET Core Web API](./02%20-%20Fundamentos%20de%20ASP.NET%20Core%20Web%20API.md)
@@ -33,6 +35,8 @@
 **Mini projeto:**
 
 > API de tarefas (To-Do API) simples, dados salvos em lista na memória.
+
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3a6e-c124-800e-94e6-2a806e4cd8f3)
 
 ---
 
@@ -52,6 +56,8 @@
 
 > CRUD completo de usuários (sem banco), usando DTOs e Services.
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3a80-dca0-800e-b9bc-b84139702765)
+
 ---
 
 ## 🔹 [ETAPA 4 — Banco de Dados + Entity Framework Core](./04%20-%20Banco%20de%20Dados%20+%20Entity%20Framework%20Core.md)
@@ -70,9 +76,13 @@
 
 > API de cadastro de produtos com banco SQL Server local.
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3a8f-5054-800e-aa00-6405250ee9e9)
+
 ---
 
 ## 🔹 [ETAPA 5 — Autenticação e Autorização (JWT)](./05%20-%20Autenticação%20e%20Autorização%20(JWT).md)
+
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3ae4-360c-800e-acb2-9befca9740a0)
 
 **Objetivo:** Proteger rotas e implementar login real.
 
@@ -87,9 +97,13 @@
 
 > API de usuários com login JWT, refresh token e roles (admin, editor).
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3ae4-360c-800e-acb2-9befca9740a0)
+
 ---
 
 ## 🔹 [ETAPA 6 — Recursos avançados da API](./06%20-%20Recursos%20avançados%20da%20API.md)
+
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3af3-cba4-800e-8e80-bf57a17526de)
 
 **Objetivo:** Preparar o backend para uso real.
 
@@ -105,6 +119,8 @@
 **Mini projeto:**
 
 > API de catálogo de filmes com paginação, filtro e documentação Swagger.
+
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3af3-cba4-800e-8e80-bf57a17526de)
 
 ---
 
@@ -124,6 +140,8 @@
 
 > API de posts com rate limit e cache.
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3b0c-77e4-800e-90de-5e1fc871749f)
+
 ---
 
 ## 🔹 [ETAPA 8 — Integrações e serviços](./08%20-%20Integrações%20e%20serviços.md)
@@ -141,6 +159,8 @@
 
 > API de upload de imagens com e-mail de confirmação assíncrono.
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3b17-be54-800e-af3e-223830158415)
+
 ---
 
 ## 🔹 [ETAPA 9 — Testes e Deploy](./09%20-%20Testes%20e%20Deploy.md)
@@ -157,6 +177,8 @@
 **Mini projeto:**
 
 > Deploy completo de uma API CRUD com JWT em contêiner Docker.
+
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3b23-dd50-800e-a66b-626c24f1d00c)
 
 ---
 
@@ -183,3 +205,6 @@
 > * Cache + Rate limit
 > * Docker + CI/CD
 > * Deploy em ambiente produtivo.
+
+
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3b31-4e80-800e-8b5a-6d0014b98e6f)

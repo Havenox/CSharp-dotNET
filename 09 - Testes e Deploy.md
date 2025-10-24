@@ -1,5 +1,7 @@
 # ETAPA 9 — Testes e Deploy (AULA COMPLETA)
 
+[💬 **Chat** 💬](https://chatgpt.com/share/68fb3b23-dd50-800e-a66b-626c24f1d00c)
+
 > **Objetivo da etapa:** garantir qualidade, estabilidade e capacidade de entrega contínua. Ao final, você terá uma API .NET containerizada, testada (unitário + integração) e publicada com HTTPS.
 
 ---
